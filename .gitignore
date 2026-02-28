@@ -1,0 +1,14 @@
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environments
+env/
+venv/
+
+# Ignore the Database (Never upload DBs to GitHub!)
+*.db
+*.sqlite3
+
+# Ignore environment variables
+.env
